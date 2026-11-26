@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two Lives. One Delta. — Greater Bay Area Term Work</title>
+  <meta name="description" content="A visual comparison of consumption patterns and medical welfare in the Greater Bay Area, 1980s and 2020s. Form 3 Integrated Humanities term work.">
+  <meta name="theme-color" content="#ffffff" id="themeColorMeta">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      var theme = "light";
+      try {
+        var saved = localStorage.getItem("tw-theme");
+        if (saved === "dark" || saved === "light") theme = saved;
+        else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+      } catch (error) {}
+      root.setAttribute("data-theme", theme);
+      root.style.colorScheme = theme;
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cpath d='M16 5 5 27h11z' fill='%23ff4d00'/%3E%3Cpath d='M16 5l11 22H16' fill='none' stroke='%23ffffff' stroke-width='1.5'/%3E%3C/svg%3E" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/term-work.css?v=20261124">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-progress" aria-hidden="true"><span id="pageProgress"></span></div>
+
+  <div class="bg-decor" aria-hidden="true">
+    <span class="bg-grid"></span>
+    <span class="bg-glow bg-glow--orange"></span>
+    <span class="bg-glow bg-glow--blue"></span>
+    <span class="bg-orbit bg-orbit--one"></span>
+    <span class="bg-orbit bg-orbit--two"></span>
+    <span class="bg-ghost bg-ghost--1980">1980</span>
+    <span class="bg-ghost bg-ghost--2020">2020</span>
+  </div>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="tw-header" id="siteHeader">
+    <a class="tw-logo" href="#top">
+      <span class="tw-logo-mark" aria-hidden="true"><svg viewBox="0 0 22 24" fill="none"><path d="M11 2.5 20 21.5H11V2.5Z" fill="#ff4d00"/><path d="M11 2.5 2 21.5h9" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      <span class="tw-logo-word">Two Lives<em>One Delta</em></span><span class="sr-only"> — back to top</span>
+    </a>
+    <span class="tw-header-divider" aria-hidden="true"></span>
+    <span class="tw-header-tag">Term Work / GBA</span>
+
+    <nav class="tw-nav" aria-label="Chapters">
+      <a href="#consumption" class="tw-nav-link" data-nav="consumption"><span>01</span>Consumption</a>
+      <a href="#medical" class="tw-nav-link" data-nav="medical"><span>02</span>Medical</a>
+      <a href="#timeline" class="tw-nav-link" data-nav="timeline"><span>03</span>Timeline</a>
+      <a href="#verdict" class="tw-nav-link" data-nav="verdict"><span>04</span>Verdict</a>
+      <a href="#quiz" class="tw-nav-link" data-nav="quiz"><span>05</span>Quiz</a>
+    </nav>
+
+    <div class="tw-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch colour theme">
+        <span class="theme-toggle-track" aria-hidden="true">
+          <span class="theme-toggle-icon theme-toggle-icon--sun"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="8" cy="8" r="2.9"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6 13 13M13 3l-1.4 1.4M4.4 11.6 3 13"/></svg></span>
+          <span class="theme-toggle-icon theme-toggle-icon--moon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M13.2 10.3A5.6 5.6 0 0 1 5.7 2.8a5.6 5.6 0 1 0 7.5 7.5Z"/></svg></span>
+          <span class="theme-toggle-thumb"></span>
+        </span>
+      </button>
+
+      <button class="menu-btn" id="menuOpen" type="button" aria-controls="menu" aria-expanded="false">
+        <span class="menu-btn-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================== MENU ============================== -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a class="tw-logo tw-logo--light" href="#top">
+          <span class="tw-logo-mark" aria-hidden="true"><svg viewBox="0 0 22 24" fill="none"><path d="M11 2.5 20 21.5H11V2.5Z" fill="#ff4d00"/><path d="M11 2.5 2 21.5h9" stroke="currentColor" stroke-width="1.5"/></svg></span>
+          <span class="tw-logo-word">Two Lives<em>One Delta</em></span><span class="sr-only"> — back to top</span>
+        </a>
+        <button class="menu-close" id="menuClose" type="button">Close <span aria-hidden="true">×</span></button>
+      </div>
+
+      <nav class="menu-nav" aria-label="Term work contents">
+        <a href="#consumption" class="menu-link"><span class="menu-num">01</span><span class="menu-word">Consumption<em>From coupons to checkout apps</em></span></a>
+        <a href="#medical" class="menu-link"><span class="menu-num">02</span><span class="menu-word">Medical<em>From barefoot doctors to 1.33 billion insured</em></span></a>
+        <a href="#timeline" class="menu-link"><span class="menu-num">03</span><span class="menu-word">Timeline<em>1978 → 2023</em></span></a>
+        <a href="#verdict" class="menu-link"><span class="menu-num">04</span><span class="menu-word">Verdict<em>Would we enjoy the 1980s?</em></span></a>
+        <a href="#quiz" class="menu-link"><span class="menu-num">05</span><span class="menu-word">Quiz<em>Five questions, instant feedback</em></span></a>
+        <a href="#sources" class="menu-link"><span class="menu-num">06</span><span class="menu-word">Sources<em>Data, images and further reading</em></span></a>
+      </nav>
+
+      <div class="menu-foot">
+        <div>
+          <p class="menu-label">Group [GROUP NO.]</p>
+          <p class="menu-names">[MEMBER 1] · [MEMBER 2] · [MEMBER 3] · [MEMBER 4]</p>
+        </div>
+        <div class="menu-actions">
+          <button class="menu-small menu-theme" type="button" data-theme-toggle>
+            <span class="menu-theme-icon" aria-hidden="true">◐</span>
+            <span data-theme-label>Dark mode</span>
+          </button>
+          <a class="menu-small" href="#top">Back to top ↑</a>
+          <button class="menu-small" type="button" data-print>Print / Save as PDF</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <canvas id="globeCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-inner shell">
+        <div class="hero-top">
+          <p class="eyebrow eyebrow--light">St. Paul’s College · Form 3 Integrated Humanities · CES</p>
+          <p class="hero-coords">22.3193° N / 114.1694° E</p>
+        </div>
+
+        <div class="hero-copy">
+          <p class="hero-label">
+            <span>A term work in two chapters</span>
+            <button class="hero-hint" type="button" data-scatter-hero aria-label="Scatter the headline dots">
+              <b aria-hidden="true">✳</b>
+              <span class="hero-hint-fine">Move your cursor through the letters — or click</span>
+              <span class="hero-hint-coarse">Tap to scatter the letters</span>
+            </button>
+          </p>
+          <h1 class="hero-title" id="heroTitle">Two lives.<br><span>One delta<span class="dot">.</span></span></h1>
+          <p class="hero-lede">How the Greater Bay Area learned to shop, and learned to heal. A visual comparison of everyday life in the 1980s and the 2020s — and an honest attempt to say which parts we would actually want back.</p>
+        </div>
+
+        <div class="hero-stats" aria-label="Key comparisons">
+          <div class="hero-stat">
+            <span class="hero-stat-label">Food share of urban spending</span>
+            <span class="hero-stat-value">56.9<span class="unit">%</span> <i>→</i> 28.8<span class="unit">%</span></span>
+            <span class="hero-stat-note">Engel coefficient · 1980 → 2023</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-label">Medical-insurance coverage</span>
+            <span class="hero-stat-value">13.4<span class="unit">%</span> <i>→</i> 94.6<span class="unit">%</span></span>
+            <span class="hero-stat-note">Mainland China · 2003 → 2023</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-label">Life expectancy at birth</span>
+            <span class="hero-stat-value">64.2 <i>→</i> 78.6</span>
+            <span class="hero-stat-note">Years · 1980 → 2023</span>
+          </div>
+        </div>
+
+        <div class="hero-foot">
+          <a class="scroll-cue" href="#brief"><span class="scroll-line" aria-hidden="true"></span>Scroll to begin</a>
+          <p class="hero-region">Hong Kong · Shenzhen · Guangzhou · Macau</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== TICKER ============================== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>1980 → 2023</span><b>●</b><span>Grain coupons → palm pay</span><b>●</b><span>Barefoot doctors → 1.33 billion insured</span><b>●</b><span>Two lives, one delta</span><b>●</b>
+        <span>1980 → 2023</span><b>●</b><span>Grain coupons → palm pay</span><b>●</b><span>Barefoot doctors → 1.33 billion insured</span><b>●</b><span>Two lives, one delta</span><b>●</b>
+      </div>
+    </div>
+
+    <!-- ============================== BRIEF ============================== -->
+    <section class="section brief" id="brief" aria-labelledby="briefTitle">
+      <div class="shell">
+        <div class="section-rail reveal">
+          <span class="rail-num">00</span>
+          <span class="rail-label">The brief</span>
+          <span class="rail-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="brief-grid">
+          <div class="brief-lead">
+            <p class="eyebrow accent-orange reveal">The assignment</p>
+            <h2 class="display reveal" id="briefTitle">Two aspects.<br>Forty years.<br>One question.</h2>
+            <p class="lede reveal">How did the everyday life of Chinese residents change between the 1980s and the 2020s — and what does that change feel like from the inside?</p>
+            <p class="reveal">This project compares the Greater Bay Area across two aspects of livelihood: <strong>consumption patterns</strong> and <strong>medical &amp; social welfare</strong>. We paired photographs with national statistics, checked the dates against official sources, and tried to separate <em>what</em> changed from <em>why</em> it changed.</p>
+            <p class="reveal">The 1980s are not a single place. Hong Kong was already a wealthy trading city; Shenzhen was a new special economic zone; much of Guangdong was still rural. The statistics below describe mainland China unless we say otherwise. Hong Kong and Macau run separate medical and welfare systems, and we treat them as GBA context, not as one uniform number.</p>
+          </div>
+
+          <aside class="brief-side">
+            <a class="aspect-card reveal" href="#consumption">
+              <span class="aspect-num">01</span>
+              <h3>Consumption patterns</h3>
+              <p>Ration coupons, state-owned counters and a narrow range of goods — then malls, Taobao and a palm scanner.</p>
+              <span class="aspect-link">Read chapter <span aria-hidden="true">→</span></span>
+            </a>
+            <a class="aspect-card aspect-card--blue reveal" href="#medical">
+              <span class="aspect-num">02</span>
+              <h3>Medical &amp; social welfare</h3>
+              <p>A village clinic and a collapsing rural scheme — then 1.33 billion people in one insurance pool.</p>
+              <span class="aspect-link">Read chapter <span aria-hidden="true">→</span></span>
+            </a>
+            <div class="method-note reveal">
+              <h4>How we worked</h4>
+              <p>Each photograph carries its author, licence and a link to the original. Each chart names its source. Where a number describes the whole country rather than the GBA, we say so.</p>
+            </div>
+          </aside>
+        </div>
+
+        <!-- EDIT: replace [GROUP NO.] and the four [MEMBER] placeholders with your names. -->
+        <div class="team-strip reveal">
+          <div>
+            <p class="eyebrow">Group [GROUP NO.]</p>
+            <p class="team-names">[MEMBER 1] <span>·</span> [MEMBER 2] <span>·</span> [MEMBER 3] <span>·</span> [MEMBER 4]</p>
+          </div>
+          <p class="team-meta">St. Paul’s College<br>2026–27</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CHAPTER 01 ============================== -->
+    <section class="chapter chapter--consumption" id="consumption" aria-labelledby="consumptionTitle">
+      <div class="shell">
+        <header class="chapter-head">
+          <div class="chapter-index reveal">
+            <span class="chapter-num">01</span>
+            <span class="chapter-kicker">Consumption patterns</span>
+          </div>
+          <div class="chapter-head-main">
+            <h2 class="chapter-title reveal" id="consumptionTitle">The queue<br>becomes a tap<span class="dot">.</span></h2>
+            <p class="chapter-standfirst reveal">In 1980, buying rice meant a coupon, a queue and a shop assistant. In 2023, it means a phone, a QR code and a rider at the door. The distance between those two sentences is the story of the Greater Bay Area.</p>
+          </div>
+        </header>
+
+        <figure class="photo photo--banner reveal">
+          <div class="photo-frame">
+            <img src="/images/term-work/consumption-1980-coupons.jpg" alt="A sheet of small, printed Guangzhou grain coupons from the 1980s" width="1800" height="709" decoding="async">
+          </div>
+          <figcaption>
+            <span class="cap-title">One-jin (500 g) grain coupons for Guangzhou. Coupons were issued locally, so a Guangzhou coupon could not be spent in Shenzhen.</span>
+            <span class="cap-src">Photo: CCCPC / Wikimedia Commons, CC BY-SA 4.0 (photographed 2022). <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%80%E5%B8%82%E4%B8%A4%E5%B9%BF%E5%B7%9E%E5%B8%82%E7%B2%AE%E7%A5%A8.jpg" target="_blank" rel="noopener">Source</a></span>
+          </figcaption>
+        </figure>
+
+        <div class="split split--1980">
+          <div class="split-copy reveal">
+            <p class="era-tag era-tag--orange">1980s / Buying</p>
+            <h3 class="split-title">Everything had a coupon. Not everything was in stock.</h3>
+            <p>In the early 1980s, an urban household bought grain, cooking oil, cloth, meat and sugar with ration coupons. The coupons were counted in <em>liang</em> and <em>jin</em>, and they were local: a coupon issued in Guangzhou was useless in Shenzhen. Behind the counter, a shop assistant fetched what was available. Customers rarely touched the goods before buying.</p>
+            <p>Stock was thin and the range was narrow. A bicycle, a sewing machine, a wristwatch or a black-and-white television was a major household purchase, often saved for over months and sometimes bought only with a separate “ticket” giving the right to buy. Rural families depended more on local markets and their own produce.</p>
+            <ul class="plain-list">
+              <li><span>Grain</span>Rice sold at the planned price — about ¥0.146 per jin in Shenzhen before 1984.</li>
+              <li><span>Coupons</span>Grain, oil, cloth, meat, sugar and soap; issued city by city.</li>
+              <li><span>Retail</span>Counter service, state-owned stores and few self-service shelves.</li>
+              <li><span>Big-ticket</span>Bicycle, sewing machine, watch, fan, black-and-white TV.</li>
+            </ul>
+          </div>
+          <figure class="photo photo--portrait photo--hotspots reveal" data-hotspots>
+            <div class="photo-frame hotspot-frame">
+              <img src="/images/term-work/consumption-1980-department-store.jpg" alt="The exterior of Qingdao No. 1 Department Store in 1988, with shoppers on the pavement and a painted billboard" width="1600" height="2285" loading="lazy" decoding="async">
+              <span class="hotspot-hint" aria-hidden="true"><i></i>Tap the dots · 3 details</span>
+              <div class="hotspot hotspot--left" style="--x:17%; --y:68%">
+                <button class="hotspot-btn" type="button" aria-expanded="false" aria-controls="hs-advertising" aria-label="Show detail: Advertising returns">
+                  <span class="hotspot-ring" aria-hidden="true"></span><span class="hotspot-core" aria-hidden="true"></span>
+                  <span class="hotspot-name" aria-hidden="true">Advertising</span>
+                </button>
+                <div class="hotspot-pop" id="hs-advertising" hidden>
+                  <button class="hotspot-close" type="button" aria-label="Close detail">×</button>
+                  <p class="hotspot-kicker">1988 · Detail 01</p>
+                  <p class="hotspot-title">Advertising returns</p>
+                  <p class="hotspot-text">A painted billboard above the entrance sells a product, not a ration. Consumer advertising was coming back, but the shelves inside were still thin.</p>
+                </div>
+              </div>
+              <div class="hotspot" style="--x:62%; --y:72%">
+                <button class="hotspot-btn" type="button" aria-expanded="false" aria-controls="hs-state-counter" aria-label="Show detail: The state counter">
+                  <span class="hotspot-ring" aria-hidden="true"></span><span class="hotspot-core" aria-hidden="true"></span>
+                  <span class="hotspot-name" aria-hidden="true">State store</span>
+                </button>
+                <div class="hotspot-pop" id="hs-state-counter" hidden>
+                  <button class="hotspot-close" type="button" aria-label="Close detail">×</button>
+                  <p class="hotspot-kicker">1988 · Detail 02</p>
+                  <p class="hotspot-title">The state counter</p>
+                  <p class="hotspot-text">The sign reads Qingdao No. 1 Department Store. Inside, goods sat behind glass counters and an assistant fetched what you asked for — browsing was not the point.</p>
+                </div>
+              </div>
+              <div class="hotspot" style="--x:45%; --y:87%">
+                <button class="hotspot-btn" type="button" aria-expanded="false" aria-controls="hs-saturday-crowd" aria-label="Show detail: Saturday crowd">
+                  <span class="hotspot-ring" aria-hidden="true"></span><span class="hotspot-core" aria-hidden="true"></span>
+                  <span class="hotspot-name" aria-hidden="true">Shoppers</span>
+                </button>
+                <div class="hotspot-pop" id="hs-saturday-crowd" hidden>
+                  <button class="hotspot-close" type="button" aria-label="Close detail">×</button>
+                  <p class="hotspot-kicker">1988 · Detail 03</p>
+                  <p class="hotspot-title">Saturday crowd</p>
+                  <p class="hotspot-text">The department store was a destination, not a daily stop. Most families bought only what their coupons and cash allowed.</p>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <span class="cap-title">Qingdao No. 1 Department Store, 1988. Shoppers queue along the pavement outside the city’s main state-run store.</span>
+              <span class="cap-src">Photo: Qingdao Yearbook Editorial Committee / Wikimedia Commons, public domain. <a href="https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E7%AC%AC%E4%B8%80%E7%99%BE%E8%B4%A7%E5%95%86%E5%BA%97.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="split split--2020 split--reverse">
+          <figure class="photo photo--portrait photo--hotspots reveal" data-hotspots>
+            <div class="photo-frame hotspot-frame">
+              <img src="/images/term-work/consumption-2020-shenzhen-mall.jpg" alt="A tall, bright shopping mall escalator in Shenzhen" width="1400" height="1675" loading="lazy" decoding="async">
+              <span class="hotspot-hint" aria-hidden="true"><i></i>Tap the dots · 3 details</span>
+              <div class="hotspot" style="--x:55%; --y:42%">
+                <button class="hotspot-btn" type="button" aria-expanded="false" aria-controls="hs-escalator" aria-label="Show detail: Vertical high street">
+                  <span class="hotspot-ring" aria-hidden="true"></span><span class="hotspot-core" aria-hidden="true"></span>
+                  <span class="hotspot-name" aria-hidden="true">Escalators</span>
+                </button>
+                <div class="hotspot-pop" id="hs-escalator" hidden>
+                  <button class="hotspot-close" type="button" aria-label="Close detail">×</button>
+                  <p class="hotspot-kicker">2024 · Detail 01</p>
+                  <p class="hotspot-title">Vertical high street</p>
+                  <p class="hotspot-text">Escalators stack the high street into one air-conditioned building: retail below, food halls and cinema above. You no longer walk between shops; you ride.</p>
+                </div>
+              </div>
+              <div class="hotspot hotspot--left" style="--x:20%; --y:69%">
+                <button class="hotspot-btn" type="button" aria-expanded="false" aria-controls="hs-service-desk" aria-label="Show detail: The service layer">
+                  <span class="hotspot-ring" aria-hidden="true"></span><span class="hotspot-core" aria-hidden="true"></span>
+                  <span class="hotspot-name" aria-hidden="true">Service desk</span>
+                </button>
+                <div class="hotspot-pop" id="hs-service-desk" hidden>
+                  <button class="hotspot-close" type="button" aria-label="Close detail">×</button>
+                  <p class="hotspot-kicker">2024 · Detail 02</p>
+                  <p class="hotspot-title">The service layer</p>
+                  <p class="hotspot-text">A concierge desk, wayfinding, delivery pick-up and app-based loyalty turn the mall into a service platform, not just a row of counters.</p>
+                </div>
+              </div>
+              <div class="hotspot hotspot--right hotspot--below" style="--x:66%; --y:33%">
+                <button class="hotspot-btn" type="button" aria-expanded="false" aria-controls="hs-brand-experience" aria-label="Show detail: Brand as experience">
+                  <span class="hotspot-ring" aria-hidden="true"></span><span class="hotspot-core" aria-hidden="true"></span>
+                  <span class="hotspot-name" aria-hidden="true">Brands</span>
+                </button>
+                <div class="hotspot-pop" id="hs-brand-experience" hidden>
+                  <button class="hotspot-close" type="button" aria-label="Close detail">×</button>
+                  <p class="hotspot-kicker">2024 · Detail 03</p>
+                  <p class="hotspot-title">Brand as experience</p>
+                  <p class="hotspot-text">The upper-floor signage is part of the product. Shops sell a look and a lifestyle as much as an item, and the visit itself is the advertising.</p>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <span class="cap-title">BO Space shopping mall, Futian, Shenzhen, June 2024. Escalators, food halls and flagship stores have turned shopping into an indoor day out.</span>
+              <span class="cap-src">Photo: BISLTAIO Tosmacia / Wikimedia Commons, CC0. <a href="https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_BO_Space_Shopping_Mall_escalators_June_2024_R12S_01.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+          <div class="split-copy reveal">
+            <p class="era-tag era-tag--blue">2020s / Buying</p>
+            <h3 class="split-title">The shop is in your hand.</h3>
+            <p>A shopper in Shenzhen or Guangzhou can order groceries, clothes, medicine or electronics from a phone and have them delivered the same day. Chain malls stack cinemas, restaurants, gyms and flagship stores into a single afternoon. At the till, a QR code or a palm scan replaces cash; the phone is optional, the hand is the wallet.</p>
+            <p>The choice is enormous, and speed is the default. Cross-border, AlipayHK, WeChat Pay HK and Octopus work across the GBA, and the Hong Kong–Zhuhai–Macau Bridge has cut the drive from Hong Kong to Zhuhai to around 45 minutes. Shopping is no longer only a transaction; it is entertainment, logistics and a data trail at the same time.</p>
+            <ul class="plain-list">
+              <li><span>Online</span>¥15.43 trillion in online retail sales in 2023; physical goods bought online were 27.6% of all retail.</li>
+              <li><span>Payment</span>QR codes, palm scanners and e-wallets; cash is optional in most city shops.</li>
+              <li><span>Malls</span>IMAX, food halls, kids’ floors and “experience” retail.</li>
+              <li><span>Cross-border</span>HZMB (2018) and the GBA plan (2019) compress the region.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="photo-duo">
+          <figure class="photo reveal">
+            <div class="photo-frame">
+              <img src="/images/term-work/consumption-2020-palm-pay.jpg" alt="A customer holding a hand over a WeChat Pay palm-payment terminal" width="1600" height="1202" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <span class="cap-title">A WeChat Pay palm terminal in a convenience store, 2024. The phone is optional; the hand is the wallet.</span>
+              <span class="cap-src">Photo: HualinXMN / Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:POS_of_Pay_with_your_palm,WeChat_Pay.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+          <figure class="photo reveal">
+            <div class="photo-frame">
+              <img src="/images/term-work/consumption-2020-hzmb-pay.jpg" alt="Staff helping passengers set up mobile payment at the Hong Kong Port of the HZMB" width="1800" height="1350" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <span class="cap-title">At the Hong Kong Port of the HZMB, staff help passengers set up Alipay and WeChat Pay, October 2024.</span>
+              <span class="cap-src">Photo: LN9267 / Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:CTB_teach_passengers_use_Aiipay_and_WeChat_Pay_in_HZMB_Hong_Kong_Port_24-10-2024.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="compare-block reveal" id="compare">
+          <div class="compare-head">
+            <div>
+              <p class="eyebrow accent-orange">Then / Now</p>
+              <h3 class="compare-title">Same delta, different street.</h3>
+            </div>
+            <p class="compare-hint"><span aria-hidden="true">↔</span> Drag to compare</p>
+          </div>
+
+          <div class="compare" data-compare style="--pos: 50%">
+            <div class="compare-panel compare-panel--before">
+              <img src="/images/term-work/consumption-1980-canton-market.jpg" alt="Street scene in Canton in 1982, with pedestrians, bicycles and low-rise shopfronts" width="1800" height="1177" loading="lazy" decoding="async">
+            </div>
+            <div class="compare-panel compare-panel--after">
+              <img src="/images/term-work/consumption-2020-guangzhou-mall.jpg" alt="The Vanke Mall in Tianhe, Guangzhou in 2024, with towers and IMAX signage" width="1800" height="1160" loading="lazy" decoding="async">
+            </div>
+            <span class="compare-tag compare-tag--before">1982</span>
+            <span class="compare-tag compare-tag--after">2024</span>
+            <span class="compare-handle" aria-hidden="true"><i></i></span>
+            <label class="sr-only" for="compareRange">Slide to compare 1982 Canton with 2024 Guangzhou</label>
+            <input class="compare-range" id="compareRange" type="range" min="0" max="100" value="50" step="1">
+          </div>
+
+          <div class="compare-caption">
+            <p><strong>Left:</strong> A street in Canton (Guangzhou), 1982. Photo: H. Grobe / Wikimedia Commons, CC BY-SA 3.0.</p>
+            <p><strong>Right:</strong> Vanke Mall, Tianhe, Guangzhou, 2024. Photo: MPCROOYW GROAHMOIOE / Wikimedia Commons, CC0.</p>
+            <p class="compare-caveat">These are not the same street. They are separated by 42 years and a few kilometres — close enough to show the direction of travel, not a before-and-after of one place.</p>
+          </div>
+        </div>
+
+        <div class="chart-block reveal">
+          <div class="chart-head">
+            <div>
+              <p class="eyebrow accent-orange">Chart 01 / The household budget</p>
+              <h3 class="chart-title">Food fell from more than half to less than a third.</h3>
+            </div>
+            <p class="chart-note">Engel coefficient: the share of household spending that goes on food. A fall usually means a household has more room to spend on other things.</p>
+          </div>
+
+          <div class="engel-chart" data-chart="engel">
+            <svg viewBox="0 0 920 360" role="img" aria-labelledby="engelTitle engelDesc">
+              <title id="engelTitle">Urban Engel coefficient in China, 1980 to 2023</title>
+              <desc id="engelDesc">The share of urban household spending on food fell from 56.9 percent in 1980 to 54.2 percent in 1990, 39.4 percent in 2000, 31.9 percent in 2010 and 28.8 percent in 2023.</desc>
+              <defs>
+                <linearGradient id="engelFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ff4d00" stop-opacity=".22"></stop>
+                  <stop offset="100%" stop-color="#ff4d00" stop-opacity="0"></stop>
+                </linearGradient>
+              </defs>
+
+              <g class="grid">
+                <line x1="70" y1="30" x2="890" y2="30"></line>
+                <line x1="70" y1="107.1" x2="890" y2="107.1"></line>
+                <line x1="70" y1="184.3" x2="890" y2="184.3"></line>
+                <line x1="70" y1="261.4" x2="890" y2="261.4"></line>
+                <line x1="70" y1="300" x2="890" y2="300"></line>
+              </g>
+              <g class="axis-labels">
+                <text x="56" y="34">60</text>
+                <text x="56" y="111">50</text>
+                <text x="56" y="188">40</text>
+                <text x="56" y="265">30</text>
+                <text x="56" y="304">25</text>
+              </g>
+
+              <path class="engel-area" d="M70,53.9 L260.7,74.7 L451.4,188.9 L642.1,246.8 L890,270.7 L890,300 L70,300 Z"></path>
+              <path class="engel-line" d="M70,53.9 L260.7,74.7 L451.4,188.9 L642.1,246.8 L890,270.7"></path>
+
+              <g class="engel-dots">
+                <circle cx="70" cy="53.9" r="5"></circle>
+                <circle cx="260.7" cy="74.7" r="5"></circle>
+                <circle cx="451.4" cy="188.9" r="5"></circle>
+                <circle cx="642.1" cy="246.8" r="5"></circle>
+                <circle cx="890" cy="270.7" r="5"></circle>
+              </g>
+
+              <g class="point-labels">
+                <text x="70" y="40">56.9%</text>
+                <text x="260.7" y="61">54.2%</text>
+                <text x="451.4" y="175">39.4%</text>
+                <text x="642.1" y="233">31.9%</text>
+                <text x="890" y="257" text-anchor="end">28.8%</text>
+              </g>
+
+              <g class="axis-years">
+                <text x="70" y="330" text-anchor="middle">1980</text>
+                <text x="260.7" y="330" text-anchor="middle">1990</text>
+                <text x="451.4" y="330" text-anchor="middle">2000</text>
+                <text x="642.1" y="330" text-anchor="middle">2010</text>
+                <text x="890" y="330" text-anchor="end">2023</text>
+              </g>
+
+              <g class="annotation">
+                <line x1="146.3" y1="30" x2="146.3" y2="300"></line>
+                <text x="154" y="44">1984 · Shenzhen ends grain coupons</text>
+              </g>
+            </svg>
+          </div>
+
+          <p class="chart-source">Sources: National Bureau of Statistics of China, China Statistical Yearbook; NBS 2023 national accounts.<sup><a class="ref" href="#src-1">1</a><a class="ref" href="#src-2">2</a></sup></p>
+        </div>
+
+        <div class="chart-block reveal">
+          <div class="chart-head">
+            <div>
+              <p class="eyebrow accent-orange">Chart 02 / What filled the home</p>
+              <h3 class="chart-title">Three appliances, one generation.</h3>
+            </div>
+            <p class="chart-note">Ownership per 100 urban households at year-end. In 1981 a refrigerator was a luxury; by 2023 there was roughly one per household.</p>
+          </div>
+
+          <div class="appliance-chart" data-chart="appliances">
+            <div class="appliance-legend">
+              <span><i class="swatch swatch--old"></i>1981</span>
+              <span><i class="swatch swatch--new"></i>2023</span>
+              <span class="legend-ref">Thin line = 1 per household</span>
+            </div>
+
+            <div class="appliance-row">
+              <div class="appliance-name"><strong>Refrigerator</strong><span>台 / 100 households</span></div>
+              <div class="appliance-bars">
+                <div class="appliance-bar"><span class="appliance-year">1981</span><div class="bar-track"><i class="bar-fill bar-fill--old" data-value="0.2" data-max="110"></i></div><span class="appliance-val">0.2</span></div>
+                <div class="appliance-bar"><span class="appliance-year">2023</span><div class="bar-track"><i class="bar-fill bar-fill--new" data-value="101.9" data-max="110"></i></div><span class="appliance-val">101.9</span></div>
+              </div>
+            </div>
+
+            <div class="appliance-row">
+              <div class="appliance-name"><strong>Colour television</strong><span>台 / 100 households</span></div>
+              <div class="appliance-bars">
+                <div class="appliance-bar"><span class="appliance-year">1981</span><div class="bar-track"><i class="bar-fill bar-fill--old" data-value="0.6" data-max="110"></i></div><span class="appliance-val">0.6</span></div>
+                <div class="appliance-bar"><span class="appliance-year">2023</span><div class="bar-track"><i class="bar-fill bar-fill--new" data-value="107.2" data-max="110"></i></div><span class="appliance-val">107.2</span></div>
+              </div>
+            </div>
+
+            <div class="appliance-row">
+              <div class="appliance-name"><strong>Washing machine</strong><span>台 / 100 households</span></div>
+              <div class="appliance-bars">
+                <div class="appliance-bar"><span class="appliance-year">1981</span><div class="bar-track"><i class="bar-fill bar-fill--old" data-value="6.3" data-max="110"></i></div><span class="appliance-val">6.3</span></div>
+                <div class="appliance-bar"><span class="appliance-year">2023</span><div class="bar-track"><i class="bar-fill bar-fill--new" data-value="98.5" data-max="110"></i></div><span class="appliance-val">98.5</span></div>
+              </div>
+            </div>
+          </div>
+          <p class="chart-source">Source: National Bureau of Statistics of China, urban household durable-consumption tables.<sup><a class="ref" href="#src-2">2</a></sup></p>
+        </div>
+
+        <div class="stat-band reveal">
+          <div class="stat-band-main">
+            <span class="stat-band-value">27.6<span>%</span></span>
+            <p class="stat-band-label">of all retail sales in China were physical goods bought online in 2023.</p>
+          </div>
+          <div class="stat-band-side">
+            <p><strong>¥15.43 trillion</strong> total online retail sales.</p>
+            <p><strong>¥13.02 trillion</strong> physical goods bought online.</p>
+            <p class="stat-band-source">Source: NBS, 2023 national economy release.<sup><a class="ref" href="#src-1">1</a></sup></p>
+          </div>
+        </div>
+
+        <div class="why">
+          <div class="why-head reveal">
+            <p class="eyebrow accent-orange">Why it changed</p>
+            <h3 class="why-title">Four shifts, not one.</h3>
+            <p>Nothing about the 2020s checkout was inevitable. Each layer depended on a political decision, a piece of infrastructure or a business model that arrived in a particular decade.</p>
+          </div>
+          <div class="causes">
+            <article class="cause reveal">
+              <span class="cause-num">01</span>
+              <span class="cause-years">1978–1984</span>
+              <h4>Reform let supply grow</h4>
+              <p>The household responsibility system raised farm output, special economic zones attracted foreign investment, and state stores lost their monopoly on everyday goods.</p>
+            </article>
+            <article class="cause reveal">
+              <span class="cause-num">02</span>
+              <span class="cause-years">1984–1994</span>
+              <h4>Rationing lost its purpose</h4>
+              <p>Shenzhen abolished grain coupons on 1 November 1984 and let prices float; other cities followed. National grain and oil rationing ended in 1993–94.</p>
+            </article>
+            <article class="cause reveal">
+              <span class="cause-num">03</span>
+              <span class="cause-years">2003–2015</span>
+              <h4>Platforms scaled choice</h4>
+              <p>Taobao (2003) and Alipay (2004) put a marketplace and a wallet on the same screen. Smartphones and delivery networks turned “online” into same-day.</p>
+            </article>
+            <article class="cause reveal">
+              <span class="cause-num">04</span>
+              <span class="cause-years">2018–2019</span>
+              <h4>A region, not a border</h4>
+              <p>The HZMB opened in 2018 and the GBA Outline Plan followed in 2019, pushing e-wallets, travel and consumer markets closer together.</p>
+            </article>
+          </div>
+        </div>
+
+        <aside class="reflection reflection--orange reveal">
+          <p class="reflection-kicker">What surprised us</p>
+          <p class="reflection-quote">Choice is not the same as certainty — and more choice is not automatically a better life.</p>
+          <div class="reflection-body">
+            <p>The 1980s shopper was not choosing between ten thousand brands; she was negotiating with one shopkeeper for one bag of rice. That is not nostalgia. It is a different relationship with uncertainty: you queued because you could not be sure the rice would be there tomorrow.</p>
+            <p>Today’s shopper has more information and more options, but also more packaging, more screens and more pressure to buy. The biggest gain is not the mall. It is the ordinary assumption that the next click will work.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== CHAPTER 02 ============================== -->
+    <section class="chapter chapter--medical" id="medical" aria-labelledby="medicalTitle">
+      <div class="shell">
+        <header class="chapter-head">
+          <div class="chapter-index reveal">
+            <span class="chapter-num">02</span>
+            <span class="chapter-kicker">Medical &amp; social welfare</span>
+          </div>
+          <div class="chapter-head-main">
+            <h2 class="chapter-title reveal" id="medicalTitle">The clinic<br>comes to you<span class="dot">.</span></h2>
+            <p class="chapter-standfirst reveal">In 1980, a village doctor carried needles in a bag and charged what a family could spare. In 2023, 1.33 billion people share a public insurance pool. The road between is not a straight line — it dips sharply before it rises.</p>
+          </div>
+        </header>
+
+        <div class="chapter-stats reveal">
+          <div class="chapter-stat"><span class="chapter-stat-label">Basic medical insurance</span><p class="chapter-stat-value">94.6<span>%</span></p><p class="chapter-stat-note">of the population · 2023</p></div>
+          <div class="chapter-stat"><span class="chapter-stat-label">People insured</span><p class="chapter-stat-value">1.33<span>billion</span></p><p class="chapter-stat-note">mainland China · 2023</p></div>
+          <div class="chapter-stat"><span class="chapter-stat-label">Life expectancy</span><p class="chapter-stat-value">78.6<span>yrs</span></p><p class="chapter-stat-note">up from 64.2 in 1980</p></div>
+          <div class="chapter-stat"><span class="chapter-stat-label">Paid out of pocket</span><p class="chapter-stat-value">27.3<span>%</span></p><p class="chapter-stat-note">of total health spending · 2023</p></div>
+        </div>
+
+        <div class="split split--1980">
+          <figure class="photo photo--portrait photo--tall reveal">
+            <div class="photo-frame">
+              <img src="/images/term-work/medical-1980-barefoot-doctor.jpg" alt="A barefoot doctor performing acupuncture on a production brigade worker" width="1052" height="1536" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <span class="cap-title">A barefoot doctor treats a production-brigade worker with acupuncture. The photograph is from the 1970s — the rural health model the 1980s inherited, then dismantled.</span>
+              <span class="cap-src">Photo: World Health Organization / D. Henrioud, attribution. <a href="https://commons.wikimedia.org/wiki/File:Chinese_barefoot_doctor_performing_acupuncture.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+          <div class="split-copy reveal">
+            <p class="era-tag era-tag--blue">1980s / Healing</p>
+            <h3 class="split-title">A doctor with a satchel — and a bill at the counter.</h3>
+            <p>In the 1980s the health system was caught between two eras. In the countryside, the cooperative medical scheme that had trained millions of barefoot doctors in the 1960s and 1970s was dissolving along with the commune. Coverage fell from 92.8% of production brigades in 1976 to about 5% by 1985.</p>
+            <p>City workers had danwei clinics and labour insurance. Rural families often paid cash, travelled to a county hospital for anything serious, and relied on a village doctor for prevention, injections and referrals. Hospitals were crowded, technology was limited, and a CT scanner was rare.</p>
+            <ul class="plain-list">
+              <li><span>Village care</span>Barefoot doctors combined basic treatment, hygiene campaigns and family planning.</li>
+              <li><span>Rural cover</span>Cooperative medical scheme: 92.8% of brigades (1976) → 52.8% (1982) → 11% (1983) → 5% (1985).</li>
+              <li><span>City cover</span>Danwei clinics and labour insurance for formal urban workers.</li>
+              <li><span>Payment</span>Cash at the counter for most rural families; travel for serious illness.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="split split--2020 split--reverse">
+          <div class="split-copy reveal">
+            <p class="era-tag era-tag--blue">2020s / Healing</p>
+            <h3 class="split-title">A card, a code, a cost-sharing formula.</h3>
+            <p>Today 1.33 billion people — 94.6% of the population — are covered by basic medical insurance, split between an employee scheme and a resident scheme. Shenzhen’s tertiary hospitals run on appointment apps and electronic records. Peking University Shenzhen Hospital and the University of Hong Kong–Shenzhen Hospital bring specialist care and Hong Kong-style management into the mainland.</p>
+            <p>In Macau, the Islands Medical Complex — Macau Union Hospital — began trial operations in December 2023 and fully opened in September 2024, operated with Peking Union Medical College Hospital. Coverage is not free care: patients still pay deductibles, co-payments and items outside the catalogue. In 2023 about 27% of health spending came directly out of pocket.</p>
+            <ul class="plain-list">
+              <li><span>Capacity</span>1,070,785 health institutions and 10.17 million beds in 2023.</li>
+              <li><span>Use</span>6.8 visits per resident per year; 1.33 billion insured.</li>
+              <li><span>Cost</span>27.3% of health spending paid out of pocket.</li>
+              <li><span>Cross-border</span>GBA hospitals, HKU–Shenzhen and Macau Union Hospital widen the network.</li>
+            </ul>
+          </div>
+          <figure class="photo reveal">
+            <div class="photo-frame">
+              <img src="/images/term-work/medical-2020-pku-hospital.jpg" alt="The bright, modern emergency department interior of Peking University Shenzhen Hospital" width="1800" height="1350" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <span class="cap-title">Emergency department, Peking University Shenzhen Hospital, Futian, 2024. Appointment apps, electronic records and specialist teams are the norm in Shenzhen’s tertiary hospitals.</span>
+              <span class="cap-src">Photo: LauihA Tschinma / Wikimedia Commons, CC0. <a href="https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%B8%E6%B7%B1%E5%9C%B3%E9%86%AB%E9%99%A2_Peking_University_Shenzhen_Hospital_April_2024_R12S_13.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <figure class="photo photo--wide reveal">
+          <div class="photo-frame">
+            <img src="/images/term-work/medical-2020-macau-hospital.jpg" alt="Macau Union Hospital, a large modern hospital complex in Cotai" width="1800" height="1242" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <span class="cap-title">Macau Union Hospital in Cotai, photographed in February 2024 during its phased opening. The public hospital is operated with Peking Union Medical College Hospital and is designed to treat major diseases in Macau.</span>
+            <span class="cap-src">Photo: LN9267 / Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Macau_Union_Hosipital_18-02-2024(1).jpg" target="_blank" rel="noopener">Source</a></span>
+          </figcaption>
+        </figure>
+
+        <div class="chart-block reveal">
+          <div class="chart-head">
+            <div>
+              <p class="eyebrow accent-blue">Chart 03 / Collapse and rebuild</p>
+              <h3 class="chart-title">The safety net disappeared. Then it came back.</h3>
+            </div>
+            <p class="chart-note">These are two different schemes, not one continuous line. The rural cooperative scheme collapsed with the commune in the early 1980s; today’s basic medical insurance was built after 1998 and 2003.</p>
+          </div>
+
+          <div class="dual-chart" data-chart="medical">
+            <div class="dual-panel">
+              <div class="dual-panel-head">
+                <span class="dual-label">Rural cooperative medical scheme</span>
+                <span class="dual-unit">% of production brigades covered</span>
+              </div>
+              <div class="vchart" aria-label="Rural cooperative medical scheme coverage: 92.8 percent in 1976, 52.8 percent in 1982, 11 percent in 1983 and 5 percent in 1985">
+                <div class="vbar" style="--h:92.8%"><b>92.8</b><i></i><span>1976</span></div>
+                <div class="vbar" style="--h:52.8%"><b>52.8</b><i></i><span>1982</span></div>
+                <div class="vbar" style="--h:11%"><b>11</b><i></i><span>1983</span></div>
+                <div class="vbar" style="--h:5%"><b>5</b><i></i><span>1985</span></div>
+              </div>
+              <p class="dual-source">Source: Wang Shaoguang, Modern China (2009).<sup><a class="ref" href="#src-6">6</a></sup></p>
+            </div>
+
+            <div class="dual-panel dual-panel--rings">
+              <div class="dual-panel-head">
+                <span class="dual-label">Basic medical insurance</span>
+                <span class="dual-unit">% of population covered</span>
+              </div>
+              <div class="ring-chart">
+                <svg viewBox="0 0 460 260" role="img" aria-labelledby="ringTitle ringDesc">
+                  <title id="ringTitle">Basic medical insurance coverage in China, 2003 and 2023</title>
+                  <desc id="ringDesc">Coverage rose from about 13.4 percent in 2003 to 94.6 percent in 2023.</desc>
+                  <g class="ring">
+                    <circle class="ring-track" cx="120" cy="128" r="78" pathLength="100"></circle>
+                    <circle class="ring-value" cx="120" cy="128" r="78" pathLength="100" data-value="13.4" transform="rotate(-90 120 128)"></circle>
+                    <text class="ring-number" x="120" y="125" text-anchor="middle">13.4<tspan>%</tspan></text>
+                    <text class="ring-year" x="120" y="158" text-anchor="middle">2003</text>
+                  </g>
+                  <g class="ring">
+                    <circle class="ring-track" cx="340" cy="128" r="78" pathLength="100"></circle>
+                    <circle class="ring-value ring-value--strong" cx="340" cy="128" r="78" pathLength="100" data-value="94.6" transform="rotate(-90 340 128)"></circle>
+                    <text class="ring-number" x="340" y="125" text-anchor="middle">94.6<tspan>%</tspan></text>
+                    <text class="ring-year" x="340" y="158" text-anchor="middle">2023</text>
+                  </g>
+                  <path class="ring-arrow" d="M224 128 H236 M231 123 L236 128 L231 133" fill="none"></path>
+                </svg>
+              </div>
+              <p class="dual-source">Sources: NHSA 2023 bulletin; BMC Global &amp; Public Health (2024).<sup><a class="ref" href="#src-3">3</a><a class="ref" href="#src-7">7</a></sup></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-strip reveal" aria-label="China health system in 2023">
+          <div class="stat-cell"><span class="stat-cell-label">Health institutions</span><strong>1,070,785</strong><span class="stat-cell-note">hospitals, clinics and village rooms</span></div>
+          <div class="stat-cell"><span class="stat-cell-label">Hospital beds</span><strong>10.17m</strong><span class="stat-cell-note">across the mainland</span></div>
+          <div class="stat-cell"><span class="stat-cell-label">Visits per resident</span><strong>6.8</strong><span class="stat-cell-note">per year, 2023</span></div>
+          <div class="stat-cell"><span class="stat-cell-label">Life expectancy</span><strong>78.6</strong><span class="stat-cell-note">years, up from 64.2 in 1980</span></div>
+        </div>
+
+        <div class="why">
+          <div class="why-head reveal">
+            <p class="eyebrow accent-blue">Why it changed</p>
+            <h3 class="why-title">A net that was cut, then rewoven.</h3>
+            <p>The 1980s did not simply “reform” health care. They removed the collective base that had funded rural clinics, and then spent two decades building a different kind of insurance system.</p>
+          </div>
+          <div class="causes">
+            <article class="cause cause--blue reveal">
+              <span class="cause-num">01</span>
+              <span class="cause-years">1978–1985</span>
+              <h4>The commune was the clinic</h4>
+              <p>As communes dissolved, the cooperative medical scheme lost its funding. Coverage fell to about 5% of villages; many barefoot doctors were dismissed or became private practitioners.</p>
+            </article>
+            <article class="cause cause--blue reveal">
+              <span class="cause-num">02</span>
+              <span class="cause-years">1998</span>
+              <h4>A city-only safety net</h4>
+              <p>The Urban Employee Basic Medical Insurance scheme pooled contributions from employers and workers. Rural residents were largely left to pay cash.</p>
+            </article>
+            <article class="cause cause--blue reveal">
+              <span class="cause-num">03</span>
+              <span class="cause-years">2003–2009</span>
+              <h4>Rebuilding from the village up</h4>
+              <p>SARS exposed the gap in public health. The New Rural Cooperative Medical Scheme piloted in 2003; the 2009 reform expanded primary care and insurance subsidies.</p>
+            </article>
+            <article class="cause cause--blue reveal">
+              <span class="cause-num">04</span>
+              <span class="cause-years">2018–2023</span>
+              <h4>One purchaser, wider region</h4>
+              <p>The National Healthcare Security Administration centralised drug purchasing and insurance. GBA cross-border care and Macau Union Hospital added capacity. Coverage reached 94.6% in 2023.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="photo-grid">
+          <figure class="photo reveal">
+            <div class="photo-frame">
+              <img src="/images/term-work/medical-1980-hospital.jpg" alt="A 1980s Chinese hospital building with patients and staff outside" width="694" height="516" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <span class="cap-title">Qingdao Medical College Affiliated Hospital, 1980s. Crowded outpatient halls and limited technology were typical of the period.</span>
+              <span class="cap-src">Photo: unknown / Wikimedia Commons, public domain. <a href="https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E9%9D%92%E5%8C%BB%E9%99%84%E9%99%A280%E5%B9%B4%E4%BB%A3.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+          <figure class="photo reveal">
+            <div class="photo-frame">
+              <img src="/images/term-work/medical-1980-hospital-ward.jpg" alt="The ward building of Qingdao Municipal Hospital below Guanxiang Hill in 1988" width="1800" height="1695" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <span class="cap-title">Ward building of Qingdao Municipal Hospital below Guanxiang Hill, 1988.</span>
+              <span class="cap-src">Photo: Qingdao Yearbook 1988 / Wikimedia Commons, public domain. <a href="https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E8%A7%82%E8%B1%A1%E5%B1%B1%E5%8F%8A%E5%B8%82%E7%AB%8B%E5%8C%BB%E9%99%A2%E7%97%85%E6%88%BF%E6%A5%BC%E5%85%AB%E5%8D%81%E5%B9%B4%E4%BB%A3.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+          <figure class="photo reveal">
+            <div class="photo-frame">
+              <img src="/images/term-work/medical-2020-shenzhen-hospital.jpg" alt="Shenzhen People's Hospital seen from the surrounding city" width="1800" height="1201" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <span class="cap-title">Shenzhen People’s Hospital seen from the surrounding city, 2023.</span>
+              <span class="cap-src">Photo: Dinkun Chen / Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:SHENZHEN_PEOPLE%27S_HOSPITAL.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+          <figure class="photo reveal">
+            <div class="photo-frame">
+              <img src="/images/term-work/medical-2020-guangzhou-hospital.jpg" alt="The nutrition restaurant at a Guangzhou hospital, with a red sign and glass entrance" width="1400" height="1867" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <span class="cap-title">The nutrition restaurant at the main Guangzhou hospital of the former Guangzhou Military Region, 2023. Hospital food service is part of the wider patient experience.</span>
+              <span class="cap-src">Photo: 中少 / Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:The_Main_Guangzhou_Hospital_of_the_Guangzhou_Military_Region_-_Interior_20230210-01.jpg" target="_blank" rel="noopener">Source</a></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <aside class="reflection reflection--blue reveal">
+          <p class="reflection-kicker">What surprised us</p>
+          <p class="reflection-quote">Insurance is not the same as health. Access is not the same as affordability.</p>
+          <div class="reflection-body">
+            <p>The 1980s barefoot doctor was close, cheap and trusted, but could do little about cancer, stroke or a complicated birth. The 2020s hospital can do far more, but it is further away and more expensive to reach. The biggest change is not technology. It is risk-sharing: illness no longer has to bankrupt a family on its own.</p>
+            <p>That is also the limit of the story. 94.6% coverage means most people can enter the system; it does not mean every treatment is free, or that a village clinic has the same equipment as a Shenzhen hospital. The gap that remains is a gap in quality, not only in insurance cards.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== TIMELINE ============================== -->
+    <section class="section timeline-section" id="timeline" aria-labelledby="timelineTitle">
+      <div class="shell">
+        <div class="section-rail section-rail--light reveal">
+          <span class="rail-num">03</span>
+          <span class="rail-label">Timeline</span>
+          <span class="rail-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="timeline-head">
+          <h2 class="timeline-title reveal" id="timelineTitle">1978 <span>→</span> 2023</h2>
+          <p class="timeline-intro reveal">Twelve dates that connect a coupon to a QR code, and a village clinic to a 1.33-billion-person insurance pool. Filter by chapter to follow one thread, or read all twelve.</p>
+        </div>
+
+        <div class="timeline-filters reveal" data-timeline-filters role="group" aria-label="Filter timeline by chapter">
+          <button class="tl-filter is-active" type="button" data-filter="all" aria-pressed="true"><span>All dates</span><b>12</b></button>
+          <button class="tl-filter" type="button" data-filter="consumption" aria-pressed="false"><i class="dot dot--orange" aria-hidden="true"></i><span>Consumption</span><b>4</b></button>
+          <button class="tl-filter" type="button" data-filter="medical" aria-pressed="false"><i class="dot dot--blue" aria-hidden="true"></i><span>Medical</span><b>5</b></button>
+          <button class="tl-filter" type="button" data-filter="policy" aria-pressed="false"><i class="dot dot--white" aria-hidden="true"></i><span>Policy</span><b>4</b></button>
+        </div>
+        <p class="timeline-status" role="status" aria-live="polite" data-timeline-status>Showing all 12 dates</p>
+
+        <div class="timeline">
+          <article class="tl-item tl-item--policy reveal" data-cat="policy">
+            <span class="tl-year">1978</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Reform</span><h3>Third Plenum</h3><p>The 11th Central Committee’s third plenary session marks the start of reform and opening. The household responsibility system begins to spread in the countryside.</p></div>
+          </article>
+          <article class="tl-item tl-item--policy reveal" data-cat="policy">
+            <span class="tl-year">1980</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Special economic zone</span><h3>Shenzhen opens</h3><p>Shenzhen becomes China’s first special economic zone. Foreign investment, factories and new consumer goods arrive at the border.</p></div>
+          </article>
+          <article class="tl-item tl-item--orange reveal" data-cat="consumption">
+            <span class="tl-year">1984</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Consumption</span><h3>Shenzhen ends grain coupons</h3><p>On 1 November, Shenzhen abolishes grain coupons and lets prices float. No. 3 rice rises from ¥0.146 to ¥0.29 per jin; the state raises wages to cushion the change.</p></div>
+          </article>
+          <article class="tl-item tl-item--blue reveal" data-cat="medical">
+            <span class="tl-year">1985</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Medical</span><h3>Rural cover collapses</h3><p>With the commune abolished, only about 5% of villages still run a cooperative medical scheme. Rural families increasingly pay cash for care.</p></div>
+          </article>
+          <article class="tl-item tl-item--orange reveal" data-cat="consumption">
+            <span class="tl-year">1993–94</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Consumption</span><h3>National rationing ends</h3><p>Grain and oil coupons are phased out across most cities. The planned queue gives way to shops, markets and prices.</p></div>
+          </article>
+          <article class="tl-item tl-item--blue reveal" data-cat="medical">
+            <span class="tl-year">1998</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Medical</span><h3>Urban employee insurance</h3><p>The Urban Employee Basic Medical Insurance scheme replaces labour insurance, pooling contributions from employers and workers.</p></div>
+          </article>
+          <article class="tl-item tl-item--orange tl-item--blue-mix reveal" data-cat="consumption medical">
+            <span class="tl-year">2003</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">SARS · Taobao · NRCMS</span><h3>A year that changed both chapters</h3><p>SARS exposes gaps in public health. The New Rural Cooperative Medical Scheme pilots in the countryside, and Taobao launches in Hangzhou.</p></div>
+          </article>
+          <article class="tl-item tl-item--orange reveal" data-cat="consumption">
+            <span class="tl-year">2004</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Consumption</span><h3>Alipay</h3><p>Online payment makes e-commerce practical for ordinary households, linking a bank account to a marketplace.</p></div>
+          </article>
+          <article class="tl-item tl-item--blue reveal" data-cat="medical">
+            <span class="tl-year">2009</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Medical</span><h3>Health reform</h3><p>The government expands primary care, insurance subsidies and essential drug lists, aiming for affordable basic care for all.</p></div>
+          </article>
+          <article class="tl-item tl-item--policy reveal" data-cat="policy">
+            <span class="tl-year">2018</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Bridge + agency</span><h3>HZMB opens; NHSA created</h3><p>The 55-km Hong Kong–Zhuhai–Macau Bridge opens, cutting the cross-border drive to about 45 minutes. The National Healthcare Security Administration is established.</p></div>
+          </article>
+          <article class="tl-item tl-item--policy reveal" data-cat="policy">
+            <span class="tl-year">2019</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Region</span><h3>GBA Outline Plan</h3><p>Hong Kong, Macau and nine Guangdong cities are framed as one living and working region, with policy coordination on travel, work and services.</p></div>
+          </article>
+          <article class="tl-item tl-item--blue reveal" data-cat="medical">
+            <span class="tl-year">2023</span><span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body"><span class="tl-tag">Medical</span><h3>94.6% insured</h3><p>Basic medical insurance covers 1.33 billion people; life expectancy reaches 78.6 years. Macau Union Hospital begins trial operations in December.</p></div>
+          </article>
+        </div>
+
+        <p class="timeline-note reveal">Dates refer to mainland China unless stated. Hong Kong and Macau have separate medical and welfare systems; their inclusion here is as GBA context, not as part of the mainland insurance figures.</p>
+      </div>
+    </section>
+
+    <!-- ============================== VERDICT ============================== -->
+    <section class="section verdict" id="verdict" aria-labelledby="verdictTitle">
+      <div class="shell">
+        <div class="section-rail reveal">
+          <span class="rail-num">04</span>
+          <span class="rail-label">Verdict</span>
+          <span class="rail-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="verdict-head">
+          <div>
+            <p class="eyebrow accent-orange reveal">The honest question</p>
+            <h2 class="display verdict-title reveal" id="verdictTitle">Would we enjoy<br>the 1980s?</h2>
+          </div>
+          <p class="verdict-intro reveal">We tried to answer this without romanticising either decade. The scores are a judgment, not a statistic: they describe how we think a Hong Kong teenager in 2026 would experience each aspect of daily life.</p>
+        </div>
+
+        <div class="score-layout">
+          <div class="scorecard reveal" data-chart="scores">
+            <div class="scorecard-head"><span>Criterion</span><span>Our score / 10</span></div>
+            <div class="score-row" style="--score:2"><div class="score-name">Shopping convenience</div><div class="score-track"><i class="score-fill"></i></div><span class="score-num">2</span></div>
+            <div class="score-row" style="--score:2"><div class="score-name">Variety of goods</div><div class="score-track"><i class="score-fill"></i></div><span class="score-num">2</span></div>
+            <div class="score-row" style="--score:6"><div class="score-name">Affordability of daily food</div><div class="score-track"><i class="score-fill"></i></div><span class="score-num">6</span></div>
+            <div class="score-row" style="--score:4"><div class="score-name">Healthcare access</div><div class="score-track"><i class="score-fill"></i></div><span class="score-num">4</span></div>
+            <div class="score-row" style="--score:3"><div class="score-name">Financial security</div><div class="score-track"><i class="score-fill"></i></div><span class="score-num">3</span></div>
+            <div class="score-row" style="--score:8"><div class="score-name">Community &amp; pace of life</div><div class="score-track"><i class="score-fill"></i></div><span class="score-num">8</span></div>
+            <p class="score-foot">Average <strong>4.2</strong> / 10 · our judgment, not a survey</p>
+          </div>
+
+          <div class="verdict-card reveal">
+            <p class="verdict-card-label">Our verdict</p>
+            <p class="verdict-score">4.2<span>/10</span></p>
+            <p class="verdict-card-text">A week, yes. A lifetime, no.</p>
+            <p>We would enjoy the 1980s for a week — the wet markets, the walkable streets, the absence of notifications. We would not choose it for a lifetime. The things we would miss are not luxuries: they are the difference between choosing what to eat and hoping it is available, and between a doctor you can reach and a doctor you can afford.</p>
+            <p class="verdict-card-note">Group judgment · St. Paul’s College · 2026–27</p>
+          </div>
+        </div>
+
+        <div class="tradeoff-grid">
+          <div class="tradeoff reveal">
+            <h3><span aria-hidden="true">+</span> What we would enjoy</h3>
+            <ul>
+              <li>Fresh food bought daily, with less packaging and less waste.</li>
+              <li>A slower rhythm: neighbourhood shops, walking, fewer screens.</li>
+              <li>Knowing the shopkeeper, the doctor and the neighbours by name.</li>
+              <li>The confidence that a simple meal did not need a supply chain.</li>
+            </ul>
+          </div>
+          <div class="tradeoff tradeoff--miss reveal">
+            <h3><span aria-hidden="true">−</span> What we would miss</h3>
+            <ul>
+              <li>Same-day delivery, mobile payment and the choice of ten thousand shops.</li>
+              <li>Advanced hospitals, specialist care and a national insurance pool.</li>
+              <li>The ability to cross the delta in under an hour.</li>
+              <li>Knowing that a medical emergency would not wipe out a family’s savings.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="closing reveal">
+          <p class="closing-kicker">The last word</p>
+          <p class="closing-text">The 1980s were not better or worse. They were <em>further away</em> — from plenty, from medicine, from the rest of the world. What we gained in forty years is real. What we lost is worth naming, too.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== QUIZ ============================== -->
+    <section class="section quiz" id="quiz" aria-labelledby="quizTitle">
+      <div class="shell">
+        <div class="section-rail section-rail--light reveal">
+          <span class="rail-num">05</span>
+          <span class="rail-label">Test yourself</span>
+          <span class="rail-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="quiz-head">
+          <div>
+            <p class="eyebrow accent-orange reveal">Five questions</p>
+            <h2 class="display reveal" id="quizTitle">Did it stick<span class="accent-orange">?</span></h2>
+          </div>
+          <p class="quiz-intro reveal">No marks, no timer. Pick an answer to see the explanation immediately, then reset and try again. Every answer comes from the two chapters above.</p>
+        </div>
+
+        <div class="quiz-shell reveal" data-quiz>
+          <div class="quiz-bar">
+            <span class="quiz-bar-label">Your score</span>
+            <span class="quiz-score"><strong data-quiz-score>0</strong><span>/ 5</span></span>
+            <div class="quiz-progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" data-quiz-progressbar><i data-quiz-progress style="--p:0%"></i></div>
+            <button class="quiz-reset" type="button" data-quiz-reset>Reset quiz</button>
+          </div>
+
+          <form class="quiz-form" novalidate>
+            <fieldset class="quiz-q" data-answer="b" data-explain="Grain, oil, cloth and meat were rationed. Coupons were issued city by city, so a Guangzhou coupon was useless in Shenzhen.">
+              <legend><span class="quiz-q-num">01</span>In the early 1980s, what did an urban household need in order to buy grain?</legend>
+              <div class="quiz-options">
+                <label class="quiz-opt"><input type="radio" name="q1" value="a"><span class="quiz-letter">A</span><span class="quiz-text">A credit card</span></label>
+                <label class="quiz-opt"><input type="radio" name="q1" value="b"><span class="quiz-letter">B</span><span class="quiz-text">A ration coupon</span></label>
+                <label class="quiz-opt"><input type="radio" name="q1" value="c"><span class="quiz-letter">C</span><span class="quiz-text">A QR code</span></label>
+                <label class="quiz-opt"><input type="radio" name="q1" value="d"><span class="quiz-letter">D</span><span class="quiz-text">A delivery app</span></label>
+              </div>
+              <p class="quiz-feedback" data-feedback hidden aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="quiz-q" data-answer="b" data-explain="Shenzhen ended grain coupons on 1 November 1984 and let prices float. National grain and oil rationing ended in 1993–94.">
+              <legend><span class="quiz-q-num">02</span>When did Shenzhen abolish grain coupons?</legend>
+              <div class="quiz-options">
+                <label class="quiz-opt"><input type="radio" name="q2" value="a"><span class="quiz-letter">A</span><span class="quiz-text">1978</span></label>
+                <label class="quiz-opt"><input type="radio" name="q2" value="b"><span class="quiz-letter">B</span><span class="quiz-text">1 November 1984</span></label>
+                <label class="quiz-opt"><input type="radio" name="q2" value="c"><span class="quiz-letter">C</span><span class="quiz-text">1998</span></label>
+                <label class="quiz-opt"><input type="radio" name="q2" value="d"><span class="quiz-letter">D</span><span class="quiz-text">2003</span></label>
+              </div>
+              <p class="quiz-feedback" data-feedback hidden aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="quiz-q" data-answer="a" data-explain="As communes dissolved, the cooperative medical scheme lost its funding. Coverage fell from 92.8% of production brigades in 1976 to about 5% by 1985.">
+              <legend><span class="quiz-q-num">03</span>Rural cooperative medical coverage collapsed in the early 1980s. Roughly what share of production brigades were still covered by 1985?</legend>
+              <div class="quiz-options">
+                <label class="quiz-opt"><input type="radio" name="q3" value="a"><span class="quiz-letter">A</span><span class="quiz-text">About 5%</span></label>
+                <label class="quiz-opt"><input type="radio" name="q3" value="b"><span class="quiz-letter">B</span><span class="quiz-text">About 25%</span></label>
+                <label class="quiz-opt"><input type="radio" name="q3" value="c"><span class="quiz-letter">C</span><span class="quiz-text">About 50%</span></label>
+                <label class="quiz-opt"><input type="radio" name="q3" value="d"><span class="quiz-letter">D</span><span class="quiz-text">About 80%</span></label>
+              </div>
+              <p class="quiz-feedback" data-feedback hidden aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="quiz-q" data-answer="c" data-explain="1.33 billion people were covered in 2023 — about 94.6% of the population. It is insurance, not free care: patients still pay deductibles and co-payments.">
+              <legend><span class="quiz-q-num">04</span>In 2023, roughly what share of mainland China’s population had basic medical insurance?</legend>
+              <div class="quiz-options">
+                <label class="quiz-opt"><input type="radio" name="q4" value="a"><span class="quiz-letter">A</span><span class="quiz-text">45%</span></label>
+                <label class="quiz-opt"><input type="radio" name="q4" value="b"><span class="quiz-letter">B</span><span class="quiz-text">68%</span></label>
+                <label class="quiz-opt"><input type="radio" name="q4" value="c"><span class="quiz-letter">C</span><span class="quiz-text">94.6%</span></label>
+                <label class="quiz-opt"><input type="radio" name="q4" value="d"><span class="quiz-letter">D</span><span class="quiz-text">99.9%</span></label>
+              </div>
+              <p class="quiz-feedback" data-feedback hidden aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="quiz-q" data-answer="c" data-explain="Our scorecard gives the 1980s 4.2 out of 10 for a 2026 teenager: a week, yes; a lifetime, no. Access and choice improved; community and pace were lost.">
+              <legend><span class="quiz-q-num">05</span>Which verdict best matches the project’s conclusion?</legend>
+              <div class="quiz-options">
+                <label class="quiz-opt"><input type="radio" name="q5" value="a"><span class="quiz-letter">A</span><span class="quiz-text">The 1980s were better in every way.</span></label>
+                <label class="quiz-opt"><input type="radio" name="q5" value="b"><span class="quiz-letter">B</span><span class="quiz-text">The 2020s are better in every way.</span></label>
+                <label class="quiz-opt"><input type="radio" name="q5" value="c"><span class="quiz-letter">C</span><span class="quiz-text">The 2020s win on access and choice; the 1980s had community and a slower pace.</span></label>
+                <label class="quiz-opt"><input type="radio" name="q5" value="d"><span class="quiz-letter">D</span><span class="quiz-text">Nothing important changed.</span></label>
+              </div>
+              <p class="quiz-feedback" data-feedback hidden aria-live="polite"></p>
+            </fieldset>
+          </form>
+
+          <div class="quiz-result" data-quiz-result hidden aria-live="polite">
+            <p class="quiz-result-kicker">Result</p>
+            <p class="quiz-result-title" data-quiz-result-title></p>
+            <p class="quiz-result-text" data-quiz-result-text></p>
+            <button class="quiz-reset quiz-reset--result" type="button" data-quiz-reset>Try again</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SOURCES ============================== -->
+    <section class="section sources" id="sources" aria-labelledby="sourcesTitle">
+      <div class="shell">
+        <div class="section-rail reveal">
+          <span class="rail-num">06</span>
+          <span class="rail-label">Sources &amp; credits</span>
+          <span class="rail-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="sources-head">
+          <h2 class="display reveal" id="sourcesTitle">Where the<br>numbers come from<span class="dot">.</span></h2>
+          <p class="reveal">Official statistics, peer-reviewed research and the original Wikimedia Commons pages for every photograph. Accessed November 2026.</p>
+        </div>
+
+        <ol class="source-list">
+          <li id="src-1" class="reveal"><span class="source-num">01</span><div><strong>National Bureau of Statistics of China.</strong> “National Economy Witnessed Momentum of Recovery with Solid Progress in High-quality Development in 2023,” 17 January 2024. <a href="https://www.stats.gov.cn/english/PressRelease/202401/t20240117_1946605.html" target="_blank" rel="noopener">stats.gov.cn</a></div></li>
+          <li id="src-2" class="reveal"><span class="source-num">02</span><div><strong>National Bureau of Statistics of China.</strong> <em>China Statistical Yearbook</em>, household consumption and durable-goods tables, 1981–2024. <a href="https://www.stats.gov.cn/sj/ndsj/" target="_blank" rel="noopener">stats.gov.cn</a></div></li>
+          <li id="src-3" class="reveal"><span class="source-num">03</span><div><strong>National Healthcare Security Administration.</strong> “2023 Statistical Bulletin on the Development of Medical Security,” 25 July 2024. <a href="https://www.nhsa.gov.cn/art/2024/7/25/art_7_13340.html" target="_blank" rel="noopener">nhsa.gov.cn</a></div></li>
+          <li id="src-4" class="reveal"><span class="source-num">04</span><div><strong>National Health Commission.</strong> “2023 Statistical Bulletin on the Development of Health Care in China,” 2024. <a href="https://www.nhc.gov.cn/wjw/c100178/202408/1de460738f81464280e9ed3277630e33/files/1734002454304_67772.pdf" target="_blank" rel="noopener">nhc.gov.cn (PDF)</a></div></li>
+          <li id="src-5" class="reveal"><span class="source-num">05</span><div><strong>World Bank.</strong> “Life expectancy at birth, total (years) — China,” 1980. <a href="https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CN" target="_blank" rel="noopener">data.worldbank.org</a></div></li>
+          <li id="src-6" class="reveal"><span class="source-num">06</span><div><strong>Wang Shaoguang.</strong> “Adapting by Learning: The Evolution of China’s Rural Health Care Financing,” <em>Modern China</em> 35(4), 2009, pp. 370–404. <a href="https://doi.org/10.1177/0097700409335381" target="_blank" rel="noopener">doi.org</a></div></li>
+          <li id="src-7" class="reveal"><span class="source-num">07</span><div><strong>BMC Global and Public Health.</strong> “China’s universal medical insurance scheme: progress and perspectives,” 2024. <a href="https://link.springer.com/article/10.1186/s44263-024-00096-9" target="_blank" rel="noopener">springer.com</a></div></li>
+          <li id="src-8" class="reveal"><span class="source-num">08</span><div><strong>Shenzhen Municipal Government.</strong> “From Shenzhen to the rest of China: grain coupons abolished,” 2022. <a href="http://www.sz.gov.cn/szstory/202212/content/post_10354051.html" target="_blank" rel="noopener">sz.gov.cn</a></div></li>
+          <li id="src-9" class="reveal"><span class="source-num">09</span><div><strong>Macao SAR Government.</strong> “CE: Macao Union Hospital a new milestone in Macao’s healthcare service,” 20 December 2023. <a href="https://www.gov.mo/en/news/318645/" target="_blank" rel="noopener">gov.mo</a></div></li>
+          <li id="src-10" class="reveal"><span class="source-num">10</span><div><strong>Macao SAR Government.</strong> “Opening of Macao Union Hospital crucial milestone for Macao’s healthcare services,” 16 September 2024. <a href="https://www.gov.mo/en/news/343825" target="_blank" rel="noopener">gov.mo</a></div></li>
+          <li id="src-11" class="reveal"><span class="source-num">11</span><div><strong>Hong Kong–Zhuhai–Macau Bridge Authority.</strong> Official bridge information, opened 24 October 2018. <a href="https://www.hzmb.gov.hk/" target="_blank" rel="noopener">hzmb.gov.hk</a></div></li>
+          <li id="src-12" class="reveal"><span class="source-num">12</span><div><strong>Hong Kong SAR Government.</strong> “Outline Development Plan for the Guangdong–Hong Kong–Macao Greater Bay Area,” 2019. <a href="https://www.bayarea.gov.hk/en/outline/plan.html" target="_blank" rel="noopener">bayarea.gov.hk</a></div></li>
+        </ol>
+
+        <div class="credits-block">
+          <div class="credits-head reveal">
+            <h3>Photo credits</h3>
+            <p>All images are from Wikimedia Commons. They are reproduced here for a school project under the licences shown. Qingdao images are included as representative examples of the national system, not as GBA-specific evidence.</p>
+          </div>
+          <ul class="credits-list">
+            <li class="reveal"><span>01</span><div><strong>Guangzhou grain coupons.</strong> CCCPC. CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%80%E5%B8%82%E4%B8%A4%E5%B9%BF%E5%B7%9E%E5%B8%82%E7%B2%AE%E7%A5%A8.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>02</span><div><strong>Street scene in Canton, 1982.</strong> H. Grobe. CC BY-SA 3.0. <a href="https://commons.wikimedia.org/wiki/File:China1982-023.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>03</span><div><strong>Qingdao No. 1 Department Store, 1988.</strong> Qingdao Yearbook Editorial Committee. Public domain. <a href="https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E7%AC%AC%E4%B8%80%E7%99%BE%E8%B4%A7%E5%95%86%E5%BA%97.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>04</span><div><strong>BO Space mall, Shenzhen, 2024.</strong> BISLTAIO Tosmacia. CC0. <a href="https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_BO_Space_Shopping_Mall_escalators_June_2024_R12S_01.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>05</span><div><strong>Vanke Mall, Tianhe, Guangzhou, 2024.</strong> MPCROOYW GROAHMOIOE. CC0. <a href="https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%9F%8E%E9%9A%9B%E5%85%AC%E8%BB%8A_InterCity_Bus_from_SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_to_%E5%BB%A3%E5%B7%9E_Guangzhou_%E5%A4%A9%E6%B2%B3%E5%8D%80_Tianhe_1144am_morning_October_2024_R12S_222_%E8%90%AC%E7%A7%91%E5%95%86%E5%A0%B4_Vanke_Mall.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>06</span><div><strong>WeChat Pay palm terminal, 2024.</strong> HualinXMN. CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:POS_of_Pay_with_your_palm,WeChat_Pay.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>07</span><div><strong>Mobile payment help at HZMB Hong Kong Port, 2024.</strong> LN9267. CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:CTB_teach_passengers_use_Aiipay_and_WeChat_Pay_in_HZMB_Hong_Kong_Port_24-10-2024.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>08</span><div><strong>Barefoot doctor performing acupuncture.</strong> World Health Organization / D. Henrioud. Attribution. <a href="https://commons.wikimedia.org/wiki/File:Chinese_barefoot_doctor_performing_acupuncture.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>09</span><div><strong>Peking University Shenzhen Hospital, 2024.</strong> LauihA Tschinma. CC0. <a href="https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%B8%E6%B7%B1%E5%9C%B3%E9%86%AB%E9%99%A2_Peking_University_Shenzhen_Hospital_April_2024_R12S_13.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>10</span><div><strong>Macau Union Hospital, 2024.</strong> LN9267. CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Macau_Union_Hosipital_18-02-2024(1).jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>11</span><div><strong>Qingdao Medical College Affiliated Hospital, 1980s.</strong> Unknown author. Public domain. <a href="https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E9%9D%92%E5%8C%BB%E9%99%84%E9%99%A280%E5%B9%B4%E4%BB%A3.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>12</span><div><strong>Qingdao Municipal Hospital ward building, 1988.</strong> Qingdao Yearbook. Public domain. <a href="https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E8%A7%82%E8%B1%A1%E5%B1%B1%E5%8F%8A%E5%B8%82%E7%AB%8B%E5%8C%BB%E9%99%A2%E7%97%85%E6%88%BF%E6%A5%BC%E5%85%AB%E5%8D%81%E5%B9%B4%E4%BB%A3.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>13</span><div><strong>Shenzhen People’s Hospital, 2023.</strong> Dinkun Chen. CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:SHENZHEN_PEOPLE%27S_HOSPITAL.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+            <li class="reveal"><span>14</span><div><strong>Guangzhou hospital nutrition restaurant, 2023.</strong> 中少. CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:The_Main_Guangzhou_Hospital_of_the_Guangzhou_Military_Region_-_Interior_20230210-01.jpg" target="_blank" rel="noopener">Commons</a></div></li>
+          </ul>
+        </div>
+
+        <div class="method-note method-note--wide reveal">
+          <h4>A note on the numbers</h4>
+          <p>“Mainland China” means the People’s Republic of China excluding Hong Kong and Macau. The 94.6% insurance figure, the 1.33 billion insured and the 78.6-year life expectancy are mainland national figures, not GBA-only figures. Hong Kong’s public hospital system and Macau’s public health system are separate and are mentioned as regional context. Engel coefficient and appliance figures are urban-household statistics. All figures are the latest available at the time of writing.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="tw-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <a class="tw-logo tw-logo--light tw-logo--footer" href="#top">
+          <span class="tw-logo-mark" aria-hidden="true"><svg viewBox="0 0 22 24" fill="none"><path d="M11 2.5 20 21.5H11V2.5Z" fill="#ff4d00"/><path d="M11 2.5 2 21.5h9" stroke="currentColor" stroke-width="1.5"/></svg></span>
+          <span class="tw-logo-word">Two Lives<em>One Delta</em></span><span class="sr-only"> — back to top</span>
+        </a>
+        <p class="footer-statement">Two lives.<br>One delta.</p>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="footer-label">Chapters</p>
+          <a href="#consumption">01 Consumption</a>
+          <a href="#medical">02 Medical</a>
+          <a href="#timeline">03 Timeline</a>
+          <a href="#verdict">04 Verdict</a>
+          <a href="#quiz">05 Quiz</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Project</p>
+          <a href="#sources">Sources &amp; credits</a>
+          <button type="button" data-print>Print / Save as PDF</button>
+          <a href="#top">Back to top ↑</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Group [GROUP NO.]</p>
+          <p>[MEMBER 1]<br>[MEMBER 2]<br>[MEMBER 3]<br>[MEMBER 4]</p>
+          <p class="footer-muted">St. Paul’s College<br>Form 3 IH · 2026–27</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Independent student term work · St. Paul’s College · Form 3 Integrated Humanities · 2026–27.</p>
+        <p>Globe: Three.js · Data: NBS · NHSA · NHC · World Bank · Wang Shaoguang</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/term-work.js?v=20261124"></script>
+</body>
+</html>
